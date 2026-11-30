@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T12:10:00Z",
+  "generatedAt": "2026-11-30T12:10:00Z",
   "items": [
     {
-      "id": "1a1c64dce4afdefc",
+      "id": "1a22a151c6a908ed",
       "courseName": "SCMT 364",
       "kind": "announcement",
-      "subject": "Simulation Reminders and Hints",
-      "receivedAt": "2026-11-10T16:32:26Z",
-      "reason": "Simulation due December 3 by 5pm, no extensions — don't wait until the last minute."
+      "subject": "Last Simulation Reminder and Course Reviews Open",
+      "receivedAt": "2026-11-30T01:32:32Z",
+      "reason": "Final reminder: both the Practice 50-Round Sim (up to 25 extra credit) and the Full 96-Round Sim (up to 250 points, max 3 attempts) are due Thursday Dec 3 at 5pm. Course review also open."
     },
     {
       "id": "1a1fecf2ee27f657-hist-final",
