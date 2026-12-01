@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-11-29T12:10:00Z",
+  "generatedAt": "2026-12-01T12:10:00Z",
   "accounts": ["personal", "school"],
   "emails": [
-    {
-      "id": "1a21e46e0cfa09ec",
-      "account": "personal",
-      "subject": "Critical security alert",
-      "from": "no-reply@accounts.google.com",
-      "receivedAt": "2026-11-27T04:51:18Z",
-      "snippet": "Some of your saved passwords were found in a data breach from a site or app you use. Your Google Account itself isn't affected, but Password Manager recommends changing those passwords now.",
-      "importance": "high",
-      "reason": "Google flagged saved passwords exposed in a third-party data breach — worth changing those passwords soon."
-    },
     {
       "id": "1a224e7e464a160b",
       "account": "personal",
