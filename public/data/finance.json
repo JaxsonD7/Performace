@@ -1,4 +1,16 @@
 {
-  "generatedAt": "2026-11-28T12:10:00Z",
-  "items": []
+  "generatedAt": "2026-12-02T12:10:00Z",
+  "items": [
+    {
+      "id": "1a234c3fdbd2f0b5",
+      "subject": "Your receipt from Render Services, Inc dba Render #2252-6205",
+      "from": "invoice+statements+acct_1CTbIsBmBV2o9vP5@stripe.com",
+      "receivedAt": "2026-12-02T03:19:48Z",
+      "amount": "$7.25",
+      "merchant": "Render",
+      "kind": "subscription_charge",
+      "reason": "Render usage billing (disk + server hours) charged successfully on card ending 4835.",
+      "severity": "info"
+    }
+  ]
 }
