@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01T12:10:00Z",
+  "generatedAt": "2026-12-03T12:10:00Z",
   "items": [
     {
-      "id": "1a22a151c6a908ed",
+      "id": "1a23b91518953fee",
       "courseName": "SCMT 364",
       "kind": "announcement",
-      "subject": "Last Simulation Reminder and Course Reviews Open",
-      "receivedAt": "2026-11-30T01:32:32Z",
-      "reason": "Final reminder: both the Practice 50-Round Sim (up to 25 extra credit) and the Full 96-Round Sim (up to 250 points, max 3 attempts) are due Thursday Dec 3 at 5pm. Course review also open."
+      "subject": "After many weeks, the time has come to finish the simulation",
+      "receivedAt": "2026-12-03T11:01:44Z",
+      "reason": "~20% of the class still hasn't completed a full simulation run — must finish within 12 hours (by 5pm today, Dec 3) or lose a quarter of the class grade."
     },
     {
       "id": "1a1fecf2ee27f657-hist-final",
@@ -23,7 +23,7 @@
       "kind": "announcement",
       "subject": "Cumulative Final Exam for all sections",
       "receivedAt": "2026-11-28T21:34:33Z",
-      "reason": "25 multiple-choice questions covering Ch 1-14 plus the Cash Budget problem; 2 hours, in your regular classroom."
+      "reason": "25 multiple-choice questions covering Ch 1-14 plus the Cash Budget problem; 2 hours, in your regular classroom. Final exam is Dec 8."
     },
     {
       "id": "1a2241b5f2194190",
@@ -40,6 +40,14 @@
       "subject": "UPDATE re: class presentations",
       "receivedAt": "2026-11-30T15:15:38Z",
       "reason": "Submit your group's slide deck before class on your presentation day so it's ready to go."
+    },
+    {
+      "id": "1a237b1a734d4f9a",
+      "courseName": "FINC 341",
+      "kind": "announcement",
+      "subject": "Quiz 11 will be at the BEGINNING of class today",
+      "receivedAt": "2026-12-02T16:58:36Z",
+      "reason": "Quiz 11 (Ch 14) at start of class; professor out sick, watch the Ch 15/16 cash-budget video instead. Help Desk closes next week (finals for TAs too)."
     }
   ]
 }

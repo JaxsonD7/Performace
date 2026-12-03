@@ -1,16 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:10:00Z",
+  "generatedAt": "2026-12-03T12:10:00Z",
   "accounts": ["personal", "school"],
-  "emails": [
-    {
-      "id": "1a224e7e464a160b",
-      "account": "personal",
-      "subject": "Share request for \"Church of the East – Group B (v5, answer bullets)\"",
-      "from": "drive-shares-dm-noreply@google.com",
-      "receivedAt": "2026-11-29T01:25:06Z",
-      "snippet": "Your school account (jaxsond@tamu.edu) is requesting access to the HIST 220 Group B presentation slides.",
-      "importance": "medium",
-      "reason": "Approve so your school account can open/edit the group's presentation — Group B presents soon in the Nov 30–Dec 2 window."
-    }
-  ]
+  "emails": []
 }
