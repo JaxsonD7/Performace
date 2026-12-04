@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T12:10:00Z",
+  "generatedAt": "2026-12-04T12:10:00Z",
   "items": [
     {
-      "id": "1a23b91518953fee",
+      "id": "1a23d89cfc6f0449",
       "courseName": "SCMT 364",
-      "kind": "announcement",
-      "subject": "After many weeks, the time has come to finish the simulation",
-      "receivedAt": "2026-12-03T11:01:44Z",
-      "reason": "~20% of the class still hasn't completed a full simulation run — must finish within 12 hours (by 5pm today, Dec 3) or lose a quarter of the class grade."
+      "kind": "grade_posted",
+      "subject": "Assignment Graded: Graded Full Simulation (up to 250 points)",
+      "receivedAt": "2026-12-03T00:00:00Z",
+      "reason": "Full simulation graded — finished before the Dec 3 5pm deadline."
     },
     {
       "id": "1a1fecf2ee27f657-hist-final",
@@ -34,20 +34,20 @@
       "reason": "Section 501 (MW 4:25pm class): Tues Dec 8, 3:30pm, Wehner 113 — check the full table for your exact section."
     },
     {
-      "id": "1a22d06b3521e6f4",
-      "courseName": "HIST 220",
-      "kind": "announcement",
-      "subject": "UPDATE re: class presentations",
-      "receivedAt": "2026-11-30T15:15:38Z",
-      "reason": "Submit your group's slide deck before class on your presentation day so it's ready to go."
-    },
-    {
       "id": "1a237b1a734d4f9a",
       "courseName": "FINC 341",
       "kind": "announcement",
       "subject": "Quiz 11 will be at the BEGINNING of class today",
       "receivedAt": "2026-12-02T16:58:36Z",
       "reason": "Quiz 11 (Ch 14) at start of class; professor out sick, watch the Ch 15/16 cash-budget video instead. Help Desk closes next week (finals for TAs too)."
+    },
+    {
+      "id": "1a23cb871e87fd0b",
+      "courseName": "MGMT 363",
+      "kind": "announcement",
+      "subject": "Class Update",
+      "receivedAt": "2026-12-03T16:24:05Z",
+      "reason": "If your final conflicts with another exam, email the professor with documentation. Early final exam (for those who already arranged it) is tomorrow 8:30-11am. Makeup Exam 3 grades and extra credit still catching up."
     }
   ]
 }
