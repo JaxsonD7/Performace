@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:10:00Z",
+  "generatedAt": "2026-12-06T12:10:00Z",
   "items": [
     {
       "id": "1a1e8a433bffad62",
@@ -16,6 +16,14 @@
       "receivedAt": "2026-12-01T06:15:04Z",
       "dueDate": "2026-12-06",
       "reason": "Fall 2026 course evaluations in HelioCampus/Canvas are open until Dec 6."
+    },
+    {
+      "id": "1a248fd9788c025f",
+      "subject": "Your phone interview at Gallagher",
+      "from": "atlas@ajg.com",
+      "receivedAt": "2026-12-06T01:35:06Z",
+      "dueDate": "2026-12-10",
+      "reason": "30-minute phone interview with Jeanna Wilson confirmed for Thursday Dec 10 at 10:00am EST — she'll call you."
     }
   ]
 }
