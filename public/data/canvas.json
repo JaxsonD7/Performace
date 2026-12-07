@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-05T12:10:00Z",
+  "generatedAt": "2026-12-07T12:10:00Z",
   "items": [
-    {
-      "id": "1a23d89cfc6f0449",
-      "courseName": "SCMT 364",
-      "kind": "grade_posted",
-      "subject": "Assignment Graded: Graded Full Simulation (up to 250 points)",
-      "receivedAt": "2026-12-03T00:00:00Z",
-      "reason": "Full simulation graded — finished before the Dec 3 5pm deadline."
-    },
     {
       "id": "1a1fecf2ee27f657-hist-final",
       "courseName": "HIST 220",
@@ -32,14 +24,6 @@
       "subject": "Final Exam times and rooms",
       "receivedAt": "2026-11-28T21:41:39Z",
       "reason": "Section 501 (MW 4:25pm class): Tues Dec 8, 3:30pm, Wehner 113 — check the full table for your exact section."
-    },
-    {
-      "id": "1a237b1a734d4f9a",
-      "courseName": "FINC 341",
-      "kind": "announcement",
-      "subject": "Quiz 11 will be at the BEGINNING of class today",
-      "receivedAt": "2026-12-02T16:58:36Z",
-      "reason": "Quiz 11 (Ch 14) at start of class; professor out sick, watch the Ch 15/16 cash-budget video instead. Help Desk closes next week (finals for TAs too)."
     },
     {
       "id": "1a23cb871e87fd0b",

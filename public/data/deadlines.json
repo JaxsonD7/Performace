@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:10:00Z",
+  "generatedAt": "2026-12-07T12:10:00Z",
   "items": [
     {
       "id": "1a1e8a433bffad62",
@@ -8,14 +8,6 @@
       "receivedAt": "2026-11-17T08:33:57Z",
       "dueDate": "2027-11-16",
       "reason": "Google AI Pro (5TB) free trial signed up Nov 16 — auto-charges $19.99/month when the trial ends unless canceled first."
-    },
-    {
-      "id": "1a2305169fd2d9d6",
-      "subject": "REMINDER: Complete Course Evaluations",
-      "from": "assessment@tamu.edu",
-      "receivedAt": "2026-12-01T06:15:04Z",
-      "dueDate": "2026-12-06",
-      "reason": "Fall 2026 course evaluations in HelioCampus/Canvas are open until Dec 6."
     },
     {
       "id": "1a248fd9788c025f",
