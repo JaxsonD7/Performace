@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:10:00Z",
+  "generatedAt": "2026-12-08T12:10:00Z",
   "items": [
     {
       "id": "1a1fecf2ee27f657-hist-final",
@@ -26,20 +26,20 @@
       "reason": "Section 501 (MW 4:25pm class): Tues Dec 8, 3:30pm, Wehner 113 — check the full table for your exact section."
     },
     {
-      "id": "1a23cb871e87fd0b",
-      "courseName": "MGMT 363",
-      "kind": "announcement",
-      "subject": "Class Update",
-      "receivedAt": "2026-12-03T16:24:05Z",
-      "reason": "If your final conflicts with another exam, email the professor with documentation. Early final exam (for those who already arranged it) is tomorrow 8:30-11am. Makeup Exam 3 grades and extra credit still catching up."
-    },
-    {
       "id": "1a241ad3c8b89857",
       "courseName": "FINC 341",
       "kind": "grade_posted",
       "subject": "Submission Posted: Quiz 13",
       "receivedAt": "2026-12-05T07:00:00Z",
       "reason": "Grade changes and new comments released on Quiz 13."
+    },
+    {
+      "id": "1a252ce87a84e5fa",
+      "courseName": "FINC 341",
+      "kind": "grade_posted",
+      "subject": "Submission Posted: Quiz 11",
+      "receivedAt": "2026-12-08T06:00:00Z",
+      "reason": "Grade changes and new comments released on Quiz 11."
     }
   ]
 }
