@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:10:00Z",
+  "generatedAt": "2026-12-09T12:10:00Z",
   "items": [
     {
       "id": "1a1e8a433bffad62",
@@ -15,7 +15,7 @@
       "from": "atlas@ajg.com",
       "receivedAt": "2026-12-06T01:35:06Z",
       "dueDate": "2026-12-10",
-      "reason": "30-minute phone interview with Jeanna Wilson confirmed for Thursday Dec 10 at 10:00am EST — she'll call you."
+      "reason": "30-minute phone interview with Jeanna Wilson confirmed for Thursday Dec 10 at 10:00am EST — she'll call you. A reminder email reconfirmed this is still on."
     },
     {
       "id": "1a255546ba061949",
@@ -23,7 +23,7 @@
       "from": "CloudPlatform-noreply@google.com",
       "receivedAt": "2026-12-08T11:05:25Z",
       "dueDate": "2026-12-09",
-      "reason": "Review/update Technical and Security Essential Contacts for your Google Cloud project before Dec 9."
+      "reason": "Review/update Technical and Security Essential Contacts for your Google Cloud project — due today."
     }
   ]
 }

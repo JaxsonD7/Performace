@@ -1,38 +1,6 @@
 {
-  "generatedAt": "2026-12-08T12:10:00Z",
+  "generatedAt": "2026-12-09T12:10:00Z",
   "items": [
-    {
-      "id": "1a1fecf2ee27f657-hist-final",
-      "courseName": "HIST 220",
-      "kind": "other",
-      "subject": "Final Short Written Assignment",
-      "receivedAt": "2026-11-21T15:52:29Z",
-      "reason": "Weekly Canvas report: Final Short Written Assignment due Dec 8 at 11:59pm."
-    },
-    {
-      "id": "1a22414da52ff2ae",
-      "courseName": "FINC 341",
-      "kind": "announcement",
-      "subject": "Cumulative Final Exam for all sections",
-      "receivedAt": "2026-11-28T21:34:33Z",
-      "reason": "25 multiple-choice questions covering Ch 1-14 plus the Cash Budget problem; 2 hours, in your regular classroom. Final exam is Dec 8."
-    },
-    {
-      "id": "1a2241b5f2194190",
-      "courseName": "FINC 341",
-      "kind": "other",
-      "subject": "Final Exam times and rooms",
-      "receivedAt": "2026-11-28T21:41:39Z",
-      "reason": "Section 501 (MW 4:25pm class): Tues Dec 8, 3:30pm, Wehner 113 — check the full table for your exact section."
-    },
-    {
-      "id": "1a241ad3c8b89857",
-      "courseName": "FINC 341",
-      "kind": "grade_posted",
-      "subject": "Submission Posted: Quiz 13",
-      "receivedAt": "2026-12-05T07:00:00Z",
-      "reason": "Grade changes and new comments released on Quiz 13."
-    },
     {
       "id": "1a252ce87a84e5fa",
       "courseName": "FINC 341",

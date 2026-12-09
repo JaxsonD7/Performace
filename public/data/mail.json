@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:10:00Z",
+  "generatedAt": "2026-12-09T12:10:00Z",
   "accounts": ["personal", "school"],
   "emails": [
     {
@@ -7,10 +7,10 @@
       "account": "personal",
       "subject": "Resume - Summer Internship 2027 (Gallagher)",
       "from": "Iva_Giddiens@ajg.com",
-      "receivedAt": "2026-12-07T21:28:03Z",
-      "snippet": "Iva connected you with two Dallas opportunities: GGB (Payton Carter & Corbin Kasten will interview you) and RPS (coordinate a call with Trevor Pierce). Also apply formally on Gallagher's website ASAP.",
+      "receivedAt": "2026-12-08T15:33:52Z",
+      "snippet": "Payton Carter (GGB) replied proposing a call Friday 12/11 at 10:30am — needs your confirmation. RPS thread via Trevor Pierce still awaiting his response. Also submit the formal online application soon.",
       "importance": "high",
-      "reason": "Active internship networking thread — follow up with Payton/Corbin if no response by end of day, coordinate with Trevor Pierce for RPS, and submit the formal online application soon."
+      "reason": "Payton Carter at Gallagher's GGB team proposed a specific call time (Fri 12/11, 10:30am) — reply to confirm or suggest another time. Separately, Trevor Pierce at RPS hasn't yet responded to Iva's introduction."
     }
   ]
 }
