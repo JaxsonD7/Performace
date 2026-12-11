@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T12:10:00Z",
+  "generatedAt": "2026-12-11T12:10:00Z",
   "accounts": ["personal", "school"],
   "emails": [
     {
       "id": "1a2510a6717f5e69",
       "account": "personal",
       "subject": "Resume - Summer Internship 2027 (Gallagher)",
-      "from": "Iva_Giddiens@ajg.com",
-      "receivedAt": "2026-12-09T15:24:37Z",
-      "snippet": "Payton Carter sent a Teams meeting invite for the GGB \"Intern Discussion\" call. Corbin Kasten is traveling until Dec 11 with limited email. RPS thread via Trevor Pierce still awaiting his response.",
+      "from": "Jeanna_Wilson@ajg.com",
+      "receivedAt": "2026-12-10T15:30:20Z",
+      "snippet": "Your Dec 10 phone interview with Jeanna Wilson went well — she's asking you to send your resume ASAP. Separately, the GGB Teams call (Payton Carter) is scheduled; Trevor Pierce at RPS still hasn't responded.",
       "importance": "high",
-      "reason": "GGB call with Payton Carter is now scheduled via Teams invite — add it to your calendar. Corbin Kasten is out of the country until Dec 11. Trevor Pierce at RPS hasn't responded yet."
+      "reason": "Jeanna Wilson at Gallagher enjoyed your interview and is waiting on your resume — send it as soon as possible. Also still pending: the scheduled GGB Teams call with Payton Carter, and no response yet from Trevor Pierce at RPS."
     }
   ]
 }

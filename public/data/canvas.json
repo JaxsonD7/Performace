@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:10:00Z",
+  "generatedAt": "2026-12-11T12:10:00Z",
   "items": [
     {
       "id": "1a252ce87a84e5fa",
@@ -8,6 +8,30 @@
       "subject": "Submission Posted: Quiz 11",
       "receivedAt": "2026-12-08T06:00:00Z",
       "reason": "Grade changes and new comments released on Quiz 11."
+    },
+    {
+      "id": "1a26285d65b8e915",
+      "courseName": "FINC 341",
+      "kind": "grade_posted",
+      "subject": "Submission Posted: Final Ex",
+      "receivedAt": "2026-12-11T00:34:24Z",
+      "reason": "Final exam grade released."
+    },
+    {
+      "id": "1a26288ee3bb1623",
+      "courseName": "FINC 341",
+      "kind": "grade_posted",
+      "subject": "Submission Posted: Final Average",
+      "receivedAt": "2026-12-11T00:37:46Z",
+      "reason": "Final course average released."
+    },
+    {
+      "id": "1a2628cf7a53464d",
+      "courseName": "FINC 341",
+      "kind": "grade_posted",
+      "subject": "Submission Posted: Final Letter Grade",
+      "receivedAt": "2026-12-11T00:42:12Z",
+      "reason": "Final letter grade for the semester released."
     }
   ]
 }
