@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:10:00Z",
+  "generatedAt": "2026-12-12T12:10:00Z",
   "accounts": ["personal", "school"],
   "emails": [
     {
@@ -7,10 +7,20 @@
       "account": "personal",
       "subject": "Resume - Summer Internship 2027 (Gallagher)",
       "from": "Jeanna_Wilson@ajg.com",
-      "receivedAt": "2026-12-10T15:30:20Z",
-      "snippet": "Your Dec 10 phone interview with Jeanna Wilson went well — she's asking you to send your resume ASAP. Separately, the GGB Teams call (Payton Carter) is scheduled; Trevor Pierce at RPS still hasn't responded.",
-      "importance": "high",
-      "reason": "Jeanna Wilson at Gallagher enjoyed your interview and is waiting on your resume — send it as soon as possible. Also still pending: the scheduled GGB Teams call with Payton Carter, and no response yet from Trevor Pierce at RPS."
+      "receivedAt": "2026-12-11T21:37:47Z",
+      "snippet": "Resume request with Jeanna Wilson is resolved — you sent it and she thanked you. Still open: the GGB Teams discussion with Payton Carter (scheduled Fri 12/11, no outcome update yet) and no reply from Trevor Pierce at RPS after 5 days.",
+      "importance": "medium",
+      "reason": "No action needed on the Jeanna Wilson thread — resume sent and acknowledged. Worth keeping an eye on: how the GGB Teams discussion with Payton Carter went, and whether RPS (Trevor Pierce) ever responds."
+    },
+    {
+      "id": "1a2656d8b306a26d",
+      "account": "personal",
+      "subject": "ALERT: New Snapchat Login Attempt",
+      "from": "no_reply@verify.snapchat.com",
+      "receivedAt": "2026-12-11T14:06:47Z",
+      "snippet": "Snapchat flagged a login attempt from an iOS device near Coppell, TX on Dec 11 at 7:51am CST — confirm this was you or secure the account.",
+      "importance": "medium",
+      "reason": "Login-attempt alert (not just a routine sign-in confirmation) — worth a quick check that this was you."
     }
   ]
 }

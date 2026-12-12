@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:10:00Z",
+  "generatedAt": "2026-12-12T12:10:00Z",
   "items": [
-    {
-      "id": "1a252ce87a84e5fa",
-      "courseName": "FINC 341",
-      "kind": "grade_posted",
-      "subject": "Submission Posted: Quiz 11",
-      "receivedAt": "2026-12-08T06:00:00Z",
-      "reason": "Grade changes and new comments released on Quiz 11."
-    },
     {
       "id": "1a26285d65b8e915",
       "courseName": "FINC 341",
@@ -32,6 +24,30 @@
       "subject": "Submission Posted: Final Letter Grade",
       "receivedAt": "2026-12-11T00:42:12Z",
       "reason": "Final letter grade for the semester released."
+    },
+    {
+      "id": "1a2674c84941c96a",
+      "courseName": "MGMT 363",
+      "kind": "grade_posted",
+      "subject": "Assignment Graded: Exam 4",
+      "receivedAt": "2026-12-11T22:49:55Z",
+      "reason": "Exam 4 has been graded."
+    },
+    {
+      "id": "1a267765606756ad",
+      "courseName": "MGMT 363",
+      "kind": "grade_posted",
+      "subject": "Assignment Graded: Attendance Quiz/9-9",
+      "receivedAt": "2026-12-11T23:35:35Z",
+      "reason": "Attendance quiz has been graded."
+    },
+    {
+      "id": "1a26776c2ac6c48c",
+      "courseName": "MGMT 363",
+      "kind": "grade_posted",
+      "subject": "Assignment Graded: Attendance Sample Quiz",
+      "receivedAt": "2026-12-11T23:36:03Z",
+      "reason": "Attendance sample quiz has been graded."
     }
   ]
 }
