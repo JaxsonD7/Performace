@@ -1,4 +1,14 @@
 {
-  "generatedAt": "2026-12-13T12:10:00Z",
-  "items": []
+  "generatedAt": "2026-12-14T12:10:00Z",
+  "items": [
+    {
+      "id": "1a2718334ca286ed",
+      "subject": "Your order's confirmed for Bluefin 21.5\" Touchscreen BrightSign Display",
+      "from": "ebay@ebay.com",
+      "receivedAt": "2026-12-13T22:25:52Z",
+      "merchant": "eBay (seller: sunnking)",
+      "status": "ordered",
+      "estimatedDate": "2026-12-18"
+    }
+  ]
 }
