@@ -1,53 +1,29 @@
 {
-  "generatedAt": "2026-12-12T12:10:00Z",
+  "generatedAt": "2026-12-15T12:10:00Z",
   "items": [
     {
-      "id": "1a26285d65b8e915",
-      "courseName": "FINC 341",
+      "id": "1a27520e50c451dd",
+      "courseName": "HIST 220",
       "kind": "grade_posted",
-      "subject": "Submission Posted: Final Ex",
-      "receivedAt": "2026-12-11T00:34:24Z",
-      "reason": "Final exam grade released."
+      "subject": "Submission Posted: Final Short Written Assignment",
+      "receivedAt": "2026-12-14T15:16:56Z",
+      "reason": "Final short written assignment grade released."
     },
     {
-      "id": "1a26288ee3bb1623",
-      "courseName": "FINC 341",
+      "id": "1a2752079534da7a",
+      "courseName": "HIST 220",
       "kind": "grade_posted",
-      "subject": "Submission Posted: Final Average",
-      "receivedAt": "2026-12-11T00:37:46Z",
-      "reason": "Final course average released."
+      "subject": "Submission Posted: Group Presentation",
+      "receivedAt": "2026-12-14T15:16:29Z",
+      "reason": "Group presentation (Church of the East — Group B) grade released."
     },
     {
-      "id": "1a2628cf7a53464d",
-      "courseName": "FINC 341",
+      "id": "1a275200d0423485",
+      "courseName": "HIST 220",
       "kind": "grade_posted",
-      "subject": "Submission Posted: Final Letter Grade",
-      "receivedAt": "2026-12-11T00:42:12Z",
-      "reason": "Final letter grade for the semester released."
-    },
-    {
-      "id": "1a2674c84941c96a",
-      "courseName": "MGMT 363",
-      "kind": "grade_posted",
-      "subject": "Assignment Graded: Exam 4",
-      "receivedAt": "2026-12-11T22:49:55Z",
-      "reason": "Exam 4 has been graded."
-    },
-    {
-      "id": "1a267765606756ad",
-      "courseName": "MGMT 363",
-      "kind": "grade_posted",
-      "subject": "Assignment Graded: Attendance Quiz/9-9",
-      "receivedAt": "2026-12-11T23:35:35Z",
-      "reason": "Attendance quiz has been graded."
-    },
-    {
-      "id": "1a26776c2ac6c48c",
-      "courseName": "MGMT 363",
-      "kind": "grade_posted",
-      "subject": "Assignment Graded: Attendance Sample Quiz",
-      "receivedAt": "2026-12-11T23:36:03Z",
-      "reason": "Attendance sample quiz has been graded."
+      "subject": "Submission Posted: Final Mapping Project",
+      "receivedAt": "2026-12-14T15:16:00Z",
+      "reason": "Final mapping project grade released."
     }
   ]
 }
