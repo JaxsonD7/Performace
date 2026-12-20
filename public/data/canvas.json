@@ -1,29 +1,4 @@
 {
-  "generatedAt": "2026-12-15T12:10:00Z",
-  "items": [
-    {
-      "id": "1a27520e50c451dd",
-      "courseName": "HIST 220",
-      "kind": "grade_posted",
-      "subject": "Submission Posted: Final Short Written Assignment",
-      "receivedAt": "2026-12-14T15:16:56Z",
-      "reason": "Final short written assignment grade released."
-    },
-    {
-      "id": "1a2752079534da7a",
-      "courseName": "HIST 220",
-      "kind": "grade_posted",
-      "subject": "Submission Posted: Group Presentation",
-      "receivedAt": "2026-12-14T15:16:29Z",
-      "reason": "Group presentation (Church of the East — Group B) grade released."
-    },
-    {
-      "id": "1a275200d0423485",
-      "courseName": "HIST 220",
-      "kind": "grade_posted",
-      "subject": "Submission Posted: Final Mapping Project",
-      "receivedAt": "2026-12-14T15:16:00Z",
-      "reason": "Final mapping project grade released."
-    }
-  ]
+  "generatedAt": "2026-12-20T12:10:00Z",
+  "items": []
 }
