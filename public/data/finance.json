@@ -1,4 +1,16 @@
 {
-  "generatedAt": "2026-12-20T12:10:00Z",
-  "items": []
+  "generatedAt": "2026-12-24T12:10:00Z",
+  "items": [
+    {
+      "id": "1a2a72944a746056",
+      "subject": "Your receipt from Venice.ai #2598-7034",
+      "from": "invoice+statements@venice.ai",
+      "receivedAt": "2026-12-24T08:27:08Z",
+      "amount": "$19.19",
+      "merchant": "Venice.ai",
+      "kind": "subscription_charge",
+      "reason": "Monthly Venice.ai subscription renewed (Dec 24 - Jan 24), charged successfully.",
+      "severity": "info"
+    }
+  ]
 }
