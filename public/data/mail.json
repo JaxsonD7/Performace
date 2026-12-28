@@ -1,5 +1,16 @@
 {
-  "generatedAt": "2026-12-20T12:10:00Z",
+  "generatedAt": "2026-12-28T12:10:00Z",
   "accounts": ["personal", "school"],
-  "emails": []
+  "emails": [
+    {
+      "id": "1a2ba640df5f85ab",
+      "account": "personal",
+      "subject": "Your phone number has been added to another account",
+      "from": "notify@x.com",
+      "receivedAt": "2026-12-28T02:04:08Z",
+      "snippet": "X says your phone number was added to a different account, so your account (@Tex7Game) can no longer use SMS commands or get SMS notifications. If this wasn't you moving it, X has a \"not my account\" link to flag it.",
+      "importance": "medium",
+      "reason": "Genuine account-impacting notice, not a routine sign-in confirmation — worth checking whether this was Jaxson's own doing or someone else claimed the number."
+    }
+  ]
 }
